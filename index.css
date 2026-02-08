@@ -1,0 +1,181 @@
+body{
+    background-image: url("sky4.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "Comfortaa", sans-serif;
+    color: #FBFBFB;
+}
+h6,h5,h3,h2,h1{
+    margin: 0;
+}
+.searchBar{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.searchdiv{
+    width: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inputfield{
+    width: 100%;
+    border-radius: 25px;
+    border: white;
+    outline: none;
+    padding: 10px;
+    /* 
+    border-radius: 25px;
+    border: white;
+    padding: 12px;
+    outline: none; */
+}
+
+.searchicon{
+    height: 30px;
+    width: 30px;
+    padding: 5px;
+    position: absolute;
+    right: 15px;
+    top: 5px;
+    color: rgba(0, 0, 0, 0.271);
+    font-size: x-large;
+}
+
+.searchicon:hover{
+    cursor: pointer;
+    
+}
+
+.mainContentParent{
+    height: 90vh;
+    display: flex;
+}
+.leftdiv{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.rightdiv{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        }
+
+.rightChild{
+    width: 90%;
+    height: 27vh;
+    margin: auto;
+}
+
+.leftchild{
+    width: 80%;
+    height: 40vh ;
+    background-color: #0a334d20;
+    margin: auto;
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+}
+.currentTemp h6{
+    font-size: larger;
+}
+
+.firstRightDiv{
+    background-color: #0a334d20;
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    padding: 10px;
+    height: 90%;
+    width: 80%;
+    margin: auto;
+}
+
+.lastRightDiv{
+    background-color: #0a334d20;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    width: fit-content;
+    height: 90%;
+    padding: 5%;
+}
+
+.icon-button{
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+@media only screen and (max-width: 768px){
+    .searchBar{
+        height: 10vh;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .searchdiv{
+        width: 80%;
+    }
+
+     .mainContentParent{
+        height: 90vh;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+     }
+
+     .leftdiv{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+     .rightdiv{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        }
+
+     .row-1{
+        display: flex;
+        align-items: center;
+        flex-wrap: w;
+     }
+     .row-2{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+     }
+
+     .row-3{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+     }
+
+     #today{
+        width: 100%;
+        justify-content: space-around;
+        align-items: center;
+     }
+}
+
+ /* @media (min-width: 768px){
+
+ } */
